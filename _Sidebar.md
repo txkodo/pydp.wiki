@@ -1,5 +1,10 @@
 # 使い方
-[[Home]]
-[[Command]]
++ [[Home]]
++ [[Command]]
++ [[Function]]
 
 # API
++[[Item]]
++[[Block]]
++[[Position]]
++[[EntitySelector]]
