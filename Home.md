@@ -2,7 +2,7 @@
 
 pythonによるデータパック生成ツール
 
-### 動作バージョン
+## 動作バージョン
 
 python 3.10+
 
@@ -26,7 +26,7 @@ Datapack.export(path)
 
 #### 生成結果
 
-###### .../saves/myworld/datapacks/mypack/pack.mcmeta
+> .../saves/myworld/datapacks/mypack/pack.mcmeta
 
 ```json
 {
@@ -36,7 +36,8 @@ Datapack.export(path)
     }
 }
 ```
-###### .../saves/myworld/datapacks/mypack/data/minecraft/functions/test.mcfunction
+
+> .../saves/myworld/datapacks/mypack/data/minecraft/functions/test.mcfunction
 
 ```mcfunction
 say hello world
