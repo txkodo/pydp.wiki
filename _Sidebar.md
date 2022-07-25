@@ -1,5 +1,5 @@
-使い方
-
+# 使い方
 [[Home]]
+[[Command]]
 
-API
+# API
