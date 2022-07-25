@@ -4,6 +4,7 @@
 + [[ファンクションを作る]]
 
 # API
++ [[Nbt]]
 + [[Item]]
 + [[Block]]
 + [[Position]]
