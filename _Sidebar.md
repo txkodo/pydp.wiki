@@ -4,7 +4,7 @@
 + [[Function]]
 
 # API
-+[[Item]]
-+[[Block]]
-+[[Position]]
-+[[EntitySelector]]
++ [[Item]]
++ [[Block]]
++ [[Position]]
++ [[EntitySelector]]
